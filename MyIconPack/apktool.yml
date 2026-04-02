@@ -7,11 +7,11 @@ doNotCompress:
 - jpg
 isFrameworkApk: false
 packageInfo:
-  forcedPackageId: '127'
+  forcedPackageId: 127
   renameManifestPackage: null
 sdkInfo:
-  minSdkVersion: '21'
-  targetSdkVersion: '33'
+  minSdkVersion: 21
+  targetSdkVersion: 33
 sharedLibrary: false
 sparseResources: false
 unknownFiles: {}
@@ -20,5 +20,5 @@ usesFramework:
   - 1
   tag: null
 versionInfo:
-  versionCode: '1'
-  versionName: '1.0'
+  versionCode: 1
+  versionName: 1.0
