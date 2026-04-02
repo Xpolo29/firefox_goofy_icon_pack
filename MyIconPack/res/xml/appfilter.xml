@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================= -->
+    <!-- MAIN LAUNCHER ACTIVITIES (Critical for Home Screen) -->
+    <!-- ================================================= -->
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.gecko.BrowserApp}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.gecko.LauncherActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.App}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AlternativeApp}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/10487}" drawable="firefox_icon"/>
+
+    <!-- ================================================= -->
+    <!-- INTERNAL & SETTINGS ACTIVITIES (The "Missing" List) -->
+    <!-- ================================================= -->
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.startupCrash.StartupCrashActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.customtabs.ExternalAppBrowserActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.widget.VoiceSearchActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/mozilla.components.features.qr.QrScanActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.settings.account.AuthCustomerTabActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.settings.account.AuthIntentReceiverActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillUnlockActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillSearchActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.messaging.NotificationClickedReveiverActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.perf.StopProfilerActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/mozilla.components.lib.crash.prompt.CrashReporterActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/mozilla.telemetry.glean.debug.GleanDebugActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/com.google.android.gms.common.api.GoogleApiActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/com.google.android.play.core.common.PlyCoreDialogWrapperActivity}" drawable="firefox_icon"/>
+
+    <!-- ================================================= -->
+    <!-- THEMED / VARIANT ICONS (Optional Visual Flavors) -->
+    <!-- ================================================= -->
+    <item component="ComponentInfo{org.mozilla.firefox/.AppCool}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppCuddling}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppFlaming}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientBlueHour}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientGoldenHour}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientMidnight}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientNorthernLights}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientSunrise}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientSunset}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppGradientTwilight}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppMinimal}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppMomo}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppPixelated}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppPride}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppRetro2004}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidBlue}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidDark}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidGreen}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidLight}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidPurple}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidPurpleDark}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/.AppSolidRed}" drawable="firefox_icon"/>
+
+    <!-- ================================================= -->
+    <!-- WIDGETS & OTHER COMPONENTS -->
+    <!-- ================================================= -->
+    <item component="ComponentInfo{org.mozilla.firefox/mozilla.components.feature.pwa.WebAppLauncherActivity}" drawable="firefox_icon"/>
+    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.gecko.search.SearchWidgetProvider}" drawable="firefox_icon"/>
+</resources>
