@@ -8,14 +8,10 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:label="My Firefox Icon">
+            android:label="My Firefox Icon"
+            android:enabled="true">
 
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
-
-            <!-- These are what icon pack managers query for -->
+            <!-- Icon pack discovery — used by Global Icon Pack module to find this pack -->
             <intent-filter>
                 <action android:name="org.adw.launcher.THEMES"/>
                 <category android:name="android.intent.category.DEFAULT"/>
