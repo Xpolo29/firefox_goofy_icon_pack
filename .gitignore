@@ -1,2 +1,6 @@
 MyIconPack/build/*
 MyIconPack/dist/*
+apktool.jar
+my-key.jks
+*.apk
+*.idsig
